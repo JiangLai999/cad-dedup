@@ -114,12 +114,15 @@ k 定义为 **候选图尺寸 / 查询图尺寸**（k>1 表示候选图更大）
   [docs/data-sources.md](docs/data-sources.md) 与 `references/MANIFEST.json`。
 - **无 license 的仓库仅作本地研究与对照使用，不复制进产品代码**；`references/` 下的代码
   仅供参考，商用前需逐一确认许可。
+- 本仓库自身的**代码与文档**采用 [MIT License](LICENSE)（Copyright © 2026 MengQi Shi /
+  JiangLai999）；上述第三方数据与参考项目**不在 MIT 覆盖范围内**，各自遵循其原始许可。
 
 ## 文档
 
 - [docs/architecture.md](docs/architecture.md)：pipeline、指纹与打分公式、阈值、限制与路线图
 - [docs/data-sources.md](docs/data-sources.md)：开源数据/参考项目清单、许可证、用途
 - [docs/environment.md](docs/environment.md)：本机环境搭建记录（含沙箱 workaround）
+- [docs/research/](docs/research/README.md)：前期两份 PDF 调研报告（技术调研 + 开发研究）
 - [data/README.md](data/README.md)：数据目录说明
 - [references/README.md](references/README.md)：参考项目说明与使用边界
 
