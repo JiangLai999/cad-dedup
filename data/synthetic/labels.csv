@@ -1,0 +1,13 @@
+query,candidate,expected_class,expected_k,note
+A_orig,A_annot,A,1.0,same geometry/size, annotations+one view differ
+A_orig,A_notch,A,1.0,same part with tiny notch (tolerated)
+A_orig,A_scale125,B,1.25,candidate is 1.25x query
+A_orig,A_scale080,B,0.8,candidate is 0.80x query
+A_scale125,A_annot,B,0.8,candidate is 0.80x query
+A_scale080,A_notch,B,1.25,candidate is 1.25x query
+A_scale125,A_notch,B,0.8,candidate is 0.80x query (tiny notch tolerated)
+B_orig,B_scale110,B,1.1,candidate is 1.10x query
+B_scale110,B_orig,B,0.9091,candidate is 0.909x query
+A_orig,B_orig,D,,different part (L-bracket, 4 holes)
+A_orig,B_scale110,D,,different part (scaled)
+B_scale110,A_notch,D,,different part

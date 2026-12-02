@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: cad-dedup
+Version: 0.1.0
+Summary: CAD drawing duplicate / similar-part retrieval PoC (DXF geometry fingerprints)
+Requires-Python: >=3.11
+Requires-Dist: ezdxf>=1.4
+Requires-Dist: numpy>=2.0
+Requires-Dist: scipy>=1.14
+Requires-Dist: shapely>=2.0
+Requires-Dist: Pillow>=10.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"

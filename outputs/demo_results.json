@@ -1,0 +1,1528 @@
+{
+  "index": {
+    "A_annot": {
+      "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\synthetic\\A_annot.dxf",
+      "units": "4",
+      "n_views": 2,
+      "stats": {
+        "units_code": 4,
+        "flatten_distance_mm": 0.5,
+        "n_segments": 16,
+        "n_circles": 4,
+        "n_bend_segments": 3,
+        "n_views": 2,
+        "n_views_fingerprinted": 2,
+        "parse_ok": true,
+        "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\synthetic\\A_annot.dxf"
+      }
+    },
+    "A_notch": {
+      "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\synthetic\\A_notch.dxf",
+      "units": "4",
+      "n_views": 3,
+      "stats": {
+        "units_code": 4,
+        "flatten_distance_mm": 0.5,
+        "n_segments": 24,
+        "n_circles": 4,
+        "n_bend_segments": 4,
+        "n_views": 3,
+        "n_views_fingerprinted": 3,
+        "parse_ok": true,
+        "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\synthetic\\A_notch.dxf"
+      }
+    },
+    "A_orig": {
+      "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\synthetic\\A_orig.dxf",
+      "units": "4",
+      "n_views": 3,
+      "stats": {
+        "units_code": 4,
+        "flatten_distance_mm": 0.5,
+        "n_segments": 20,
+        "n_circles": 4,
+        "n_bend_segments": 4,
+        "n_views": 3,
+        "n_views_fingerprinted": 3,
+        "parse_ok": true,
+        "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\synthetic\\A_orig.dxf"
+      }
+    },
+    "A_scale080": {
+      "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\synthetic\\A_scale080.dxf",
+      "units": "4",
+      "n_views": 2,
+      "stats": {
+        "units_code": 4,
+        "flatten_distance_mm": 0.5,
+        "n_segments": 16,
+        "n_circles": 4,
+        "n_bend_segments": 3,
+        "n_views": 2,
+        "n_views_fingerprinted": 2,
+        "parse_ok": true,
+        "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\synthetic\\A_scale080.dxf"
+      }
+    },
+    "A_scale125": {
+      "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\synthetic\\A_scale125.dxf",
+      "units": "4",
+      "n_views": 3,
+      "stats": {
+        "units_code": 4,
+        "flatten_distance_mm": 0.5,
+        "n_segments": 20,
+        "n_circles": 4,
+        "n_bend_segments": 4,
+        "n_views": 3,
+        "n_views_fingerprinted": 3,
+        "parse_ok": true,
+        "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\synthetic\\A_scale125.dxf"
+      }
+    },
+    "B_orig": {
+      "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\synthetic\\B_orig.dxf",
+      "units": "4",
+      "n_views": 3,
+      "stats": {
+        "units_code": 4,
+        "flatten_distance_mm": 0.5,
+        "n_segments": 14,
+        "n_circles": 8,
+        "n_bend_segments": 3,
+        "n_views": 3,
+        "n_views_fingerprinted": 3,
+        "parse_ok": true,
+        "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\synthetic\\B_orig.dxf"
+      }
+    },
+    "B_scale110": {
+      "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\synthetic\\B_scale110.dxf",
+      "units": "4",
+      "n_views": 3,
+      "stats": {
+        "units_code": 4,
+        "flatten_distance_mm": 0.5,
+        "n_segments": 14,
+        "n_circles": 8,
+        "n_bend_segments": 3,
+        "n_views": 3,
+        "n_views_fingerprinted": 3,
+        "parse_ok": true,
+        "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\synthetic\\B_scale110.dxf"
+      }
+    },
+    "drawing_baseline": {
+      "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\samples\\agentcad\\drawing_baseline.dxf",
+      "units": "4",
+      "n_views": 3,
+      "stats": {
+        "units_code": 4,
+        "flatten_distance_mm": 0.5,
+        "n_segments": 12,
+        "n_circles": 1,
+        "n_bend_segments": 0,
+        "n_views": 3,
+        "n_views_fingerprinted": 3,
+        "parse_ok": true,
+        "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\samples\\agentcad\\drawing_baseline.dxf"
+      }
+    },
+    "drawing_edited": {
+      "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\samples\\agentcad\\drawing_edited.dxf",
+      "units": "4",
+      "n_views": 3,
+      "stats": {
+        "units_code": 4,
+        "flatten_distance_mm": 0.5,
+        "n_segments": 16,
+        "n_circles": 1,
+        "n_bend_segments": 0,
+        "n_views": 3,
+        "n_views_fingerprinted": 3,
+        "parse_ok": true,
+        "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\samples\\agentcad\\drawing_edited.dxf"
+      }
+    },
+    "mounting-plate-8": {
+      "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\samples\\agentcad\\mounting-plate-8.dxf",
+      "units": "4",
+      "n_views": 2,
+      "stats": {
+        "units_code": 4,
+        "flatten_distance_mm": 0.5,
+        "n_segments": 12,
+        "n_circles": 4,
+        "n_bend_segments": 0,
+        "n_views": 2,
+        "n_views_fingerprinted": 2,
+        "parse_ok": true,
+        "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\samples\\agentcad\\mounting-plate-8.dxf"
+      }
+    },
+    "CST-A-001_mounting_plate": {
+      "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\samples\\haiha_iso\\CST-A-001_mounting_plate.dxf",
+      "units": "4",
+      "n_views": 1,
+      "stats": {
+        "units_code": 4,
+        "flatten_distance_mm": 0.5,
+        "n_segments": 64,
+        "n_circles": 4,
+        "n_bend_segments": 0,
+        "n_views": 1,
+        "n_views_fingerprinted": 1,
+        "parse_ok": true,
+        "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\samples\\haiha_iso\\CST-A-001_mounting_plate.dxf"
+      }
+    },
+    "CST-C-001_step_bearing": {
+      "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\samples\\haiha_iso\\CST-C-001_step_bearing.dxf",
+      "units": "1",
+      "n_views": 2,
+      "stats": {
+        "units_code": 1,
+        "flatten_distance_mm": 0.5,
+        "n_segments": 200,
+        "n_circles": 6,
+        "n_bend_segments": 0,
+        "n_views": 2,
+        "n_views_fingerprinted": 2,
+        "parse_ok": true,
+        "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\samples\\haiha_iso\\CST-C-001_step_bearing.dxf"
+      }
+    },
+    "dim_sample": {
+      "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\samples\\librecad\\dim_sample.dxf",
+      "units": "4",
+      "n_views": 1,
+      "stats": {
+        "units_code": 4,
+        "flatten_distance_mm": 0.5,
+        "n_segments": 24,
+        "n_circles": 3,
+        "n_bend_segments": 0,
+        "n_views": 1,
+        "n_views_fingerprinted": 1,
+        "parse_ok": true,
+        "path": "C:\\Users\\21986\\Desktop\\CAD图纸查重及零件复用\\cad-dedup\\data\\samples\\librecad\\dim_sample.dxf"
+      }
+    }
+  },
+  "queries": {
+    "A_orig": [
+      {
+        "query": "A_orig",
+        "candidate": "A_scale125",
+        "score": 1.0,
+        "class": "B",
+        "scale_k": 1.25,
+        "scale_consistency": 0.0,
+        "matched_views": 3,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 1.0,
+            "k": 1.25
+          },
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 1.0,
+            "k": 1.25
+          },
+          {
+            "q": 2,
+            "c": 2,
+            "sim": 1.0,
+            "k": 1.25
+          }
+        ],
+        "reason": "相似度 1.000，形状一致、候选图为查询图的 1.250 倍（比例一致性偏差 0.0%），建议按 0.800 缩放候选图改图复用；需复核板厚/孔径/折弯半径等标准要素"
+      },
+      {
+        "query": "A_orig",
+        "candidate": "A_notch",
+        "score": 0.9994,
+        "class": "A",
+        "scale_k": 1.0,
+        "scale_consistency": 0.0,
+        "matched_views": 3,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.9983,
+            "k": 1.0
+          },
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 1.0,
+            "k": 1.0
+          },
+          {
+            "q": 2,
+            "c": 2,
+            "sim": 1.0,
+            "k": 1.0
+          }
+        ],
+        "reason": "相似度 0.999，形状一致且尺寸基本一致（候选/查询 k≈1.000，比例一致性偏差 0.0%），可按同件直接复用（人工确认）"
+      },
+      {
+        "query": "A_orig",
+        "candidate": "A_annot",
+        "score": 0.96,
+        "class": "A",
+        "scale_k": 1.0,
+        "scale_consistency": 0.0,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 1.0,
+            "k": 1.0
+          },
+          {
+            "q": 2,
+            "c": 1,
+            "sim": 1.0,
+            "k": 1.0
+          }
+        ],
+        "reason": "相似度 0.960，形状一致且尺寸基本一致（候选/查询 k≈1.000，比例一致性偏差 0.0%），可按同件直接复用（人工确认）"
+      },
+      {
+        "query": "A_orig",
+        "candidate": "A_scale080",
+        "score": 0.96,
+        "class": "B",
+        "scale_k": 0.8,
+        "scale_consistency": 0.0,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 1.0,
+            "k": 0.8
+          },
+          {
+            "q": 2,
+            "c": 1,
+            "sim": 1.0,
+            "k": 0.8
+          }
+        ],
+        "reason": "相似度 0.960，形状一致、候选图为查询图的 0.800 倍（比例一致性偏差 0.0%），建议按 1.250 缩放候选图改图复用；需复核板厚/孔径/折弯半径等标准要素"
+      },
+      {
+        "query": "A_orig",
+        "candidate": "drawing_edited",
+        "score": 0.6279,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 3,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.5,
+            "k": 0.7654
+          },
+          {
+            "q": 1,
+            "c": 2,
+            "sim": 0.6507,
+            "k": 1.1323
+          },
+          {
+            "q": 2,
+            "c": 1,
+            "sim": 0.487,
+            "k": 0.6356
+          }
+        ],
+        "reason": "相似度 0.628 过低，判为不同件；3 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "A_orig",
+        "candidate": "B_orig",
+        "score": 0.6095,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.7365,
+            "k": 1.3038
+          },
+          {
+            "q": 2,
+            "c": 0,
+            "sim": 0.5318,
+            "k": 1.3656
+          }
+        ],
+        "reason": "相似度 0.609 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "A_orig",
+        "candidate": "B_scale110",
+        "score": 0.6094,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.7364,
+            "k": 1.4342
+          },
+          {
+            "q": 2,
+            "c": 0,
+            "sim": 0.5318,
+            "k": 1.5021
+          }
+        ],
+        "reason": "相似度 0.609 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "A_orig",
+        "candidate": "CST-C-001_step_bearing",
+        "score": 0.607,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 1,
+            "sim": 0.461,
+            "k": 2.8727
+          },
+          {
+            "q": 2,
+            "c": 0,
+            "sim": 0.6583,
+            "k": 2.5916
+          }
+        ],
+        "reason": "相似度 0.607 过低，判为不同件；2 对视图匹配（查询 3 / 候选 2）"
+      },
+      {
+        "query": "A_orig",
+        "candidate": "drawing_baseline",
+        "score": 0.5734,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 1,
+            "c": 2,
+            "sim": 0.6507,
+            "k": 1.1323
+          },
+          {
+            "q": 2,
+            "c": 1,
+            "sim": 0.487,
+            "k": 0.6356
+          }
+        ],
+        "reason": "相似度 0.573 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "A_orig",
+        "candidate": "dim_sample",
+        "score": 0.5589,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 1,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.5736,
+            "k": 1.0832
+          }
+        ],
+        "reason": "相似度 0.559 过低，判为不同件；1 对视图匹配（查询 3 / 候选 1）"
+      }
+    ],
+    "A_scale080": [
+      {
+        "query": "A_scale080",
+        "candidate": "A_annot",
+        "score": 1.0,
+        "class": "B",
+        "scale_k": 1.25,
+        "scale_consistency": 0.0,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 1.0,
+            "k": 1.25
+          },
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 1.0,
+            "k": 1.25
+          }
+        ],
+        "reason": "相似度 1.000，形状一致、候选图为查询图的 1.250 倍（比例一致性偏差 0.0%），建议按 0.800 缩放候选图改图复用；需复核板厚/孔径/折弯半径等标准要素"
+      },
+      {
+        "query": "A_scale080",
+        "candidate": "A_orig",
+        "score": 0.96,
+        "class": "B",
+        "scale_k": 1.25,
+        "scale_consistency": 0.0,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 1.0,
+            "k": 1.25
+          },
+          {
+            "q": 1,
+            "c": 2,
+            "sim": 1.0,
+            "k": 1.25
+          }
+        ],
+        "reason": "相似度 0.960，形状一致、候选图为查询图的 1.250 倍（比例一致性偏差 0.0%），建议按 0.800 缩放候选图改图复用；需复核板厚/孔径/折弯半径等标准要素"
+      },
+      {
+        "query": "A_scale080",
+        "candidate": "A_scale125",
+        "score": 0.96,
+        "class": "B",
+        "scale_k": 1.5625,
+        "scale_consistency": 0.0,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 1.0,
+            "k": 1.5625
+          },
+          {
+            "q": 1,
+            "c": 2,
+            "sim": 1.0,
+            "k": 1.5625
+          }
+        ],
+        "reason": "相似度 0.960，形状一致、候选图为查询图的 1.562 倍（比例一致性偏差 0.0%），建议按 0.640 缩放候选图改图复用；需复核板厚/孔径/折弯半径等标准要素"
+      },
+      {
+        "query": "A_scale080",
+        "candidate": "A_notch",
+        "score": 0.9593,
+        "class": "B",
+        "scale_k": 1.25,
+        "scale_consistency": 0.0,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.9983,
+            "k": 1.25
+          },
+          {
+            "q": 1,
+            "c": 2,
+            "sim": 1.0,
+            "k": 1.25
+          }
+        ],
+        "reason": "相似度 0.959，形状一致、候选图为查询图的 1.250 倍（比例一致性偏差 0.0%），建议按 0.800 缩放候选图改图复用；需复核板厚/孔径/折弯半径等标准要素"
+      },
+      {
+        "query": "A_scale080",
+        "candidate": "CST-C-001_step_bearing",
+        "score": 0.647,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 1,
+            "sim": 0.461,
+            "k": 3.5909
+          },
+          {
+            "q": 1,
+            "c": 0,
+            "sim": 0.6583,
+            "k": 3.2395
+          }
+        ],
+        "reason": "相似度 0.647 过低，判为不同件；2 对视图匹配（查询 2 / 候选 2）"
+      },
+      {
+        "query": "A_scale080",
+        "candidate": "dim_sample",
+        "score": 0.5922,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 1,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.5736,
+            "k": 1.354
+          }
+        ],
+        "reason": "相似度 0.592 过低，判为不同件；1 对视图匹配（查询 2 / 候选 1）"
+      },
+      {
+        "query": "A_scale080",
+        "candidate": "CST-A-001_mounting_plate",
+        "score": 0.5774,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 1,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.555,
+            "k": 1.381
+          }
+        ],
+        "reason": "相似度 0.577 过低，判为不同件；1 对视图匹配（查询 2 / 候选 1）"
+      },
+      {
+        "query": "A_scale080",
+        "candidate": "drawing_edited",
+        "score": 0.5579,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.5,
+            "k": 0.9567
+          },
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.487,
+            "k": 0.7945
+          }
+        ],
+        "reason": "相似度 0.558 过低，判为不同件；2 对视图匹配（查询 2 / 候选 3）"
+      },
+      {
+        "query": "A_scale080",
+        "candidate": "B_orig",
+        "score": 0.5054,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 1,
+        "view_pairs": [
+          {
+            "q": 1,
+            "c": 0,
+            "sim": 0.5318,
+            "k": 1.7069
+          }
+        ],
+        "reason": "相似度 0.505 过低，判为不同件；1 对视图匹配（查询 2 / 候选 3）"
+      },
+      {
+        "query": "A_scale080",
+        "candidate": "B_scale110",
+        "score": 0.5054,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 1,
+        "view_pairs": [
+          {
+            "q": 1,
+            "c": 0,
+            "sim": 0.5318,
+            "k": 1.8776
+          }
+        ],
+        "reason": "相似度 0.505 过低，判为不同件；1 对视图匹配（查询 2 / 候选 3）"
+      }
+    ],
+    "A_scale125": [
+      {
+        "query": "A_scale125",
+        "candidate": "A_orig",
+        "score": 1.0,
+        "class": "B",
+        "scale_k": 0.8,
+        "scale_consistency": 0.0,
+        "matched_views": 3,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 1.0,
+            "k": 0.8
+          },
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 1.0,
+            "k": 0.8
+          },
+          {
+            "q": 2,
+            "c": 2,
+            "sim": 1.0,
+            "k": 0.8
+          }
+        ],
+        "reason": "相似度 1.000，形状一致、候选图为查询图的 0.800 倍（比例一致性偏差 0.0%），建议按 1.250 缩放候选图改图复用；需复核板厚/孔径/折弯半径等标准要素"
+      },
+      {
+        "query": "A_scale125",
+        "candidate": "A_notch",
+        "score": 0.9994,
+        "class": "B",
+        "scale_k": 0.8,
+        "scale_consistency": 0.0,
+        "matched_views": 3,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.9983,
+            "k": 0.8
+          },
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 1.0,
+            "k": 0.8
+          },
+          {
+            "q": 2,
+            "c": 2,
+            "sim": 1.0,
+            "k": 0.8
+          }
+        ],
+        "reason": "相似度 0.999，形状一致、候选图为查询图的 0.800 倍（比例一致性偏差 0.0%），建议按 1.250 缩放候选图改图复用；需复核板厚/孔径/折弯半径等标准要素"
+      },
+      {
+        "query": "A_scale125",
+        "candidate": "A_annot",
+        "score": 0.96,
+        "class": "B",
+        "scale_k": 0.8,
+        "scale_consistency": 0.0,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 1.0,
+            "k": 0.8
+          },
+          {
+            "q": 2,
+            "c": 1,
+            "sim": 1.0,
+            "k": 0.8
+          }
+        ],
+        "reason": "相似度 0.960，形状一致、候选图为查询图的 0.800 倍（比例一致性偏差 0.0%），建议按 1.250 缩放候选图改图复用；需复核板厚/孔径/折弯半径等标准要素"
+      },
+      {
+        "query": "A_scale125",
+        "candidate": "A_scale080",
+        "score": 0.96,
+        "class": "B",
+        "scale_k": 0.64,
+        "scale_consistency": 0.0,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 1.0,
+            "k": 0.64
+          },
+          {
+            "q": 2,
+            "c": 1,
+            "sim": 1.0,
+            "k": 0.64
+          }
+        ],
+        "reason": "相似度 0.960，形状一致、候选图为查询图的 0.640 倍（比例一致性偏差 0.0%），建议按 1.562 缩放候选图改图复用；需复核板厚/孔径/折弯半径等标准要素"
+      },
+      {
+        "query": "A_scale125",
+        "candidate": "drawing_edited",
+        "score": 0.6279,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 3,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.5,
+            "k": 0.6123
+          },
+          {
+            "q": 1,
+            "c": 2,
+            "sim": 0.6507,
+            "k": 0.9058
+          },
+          {
+            "q": 2,
+            "c": 1,
+            "sim": 0.487,
+            "k": 0.5085
+          }
+        ],
+        "reason": "相似度 0.628 过低，判为不同件；3 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "A_scale125",
+        "candidate": "B_orig",
+        "score": 0.6095,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.7365,
+            "k": 1.0431
+          },
+          {
+            "q": 2,
+            "c": 0,
+            "sim": 0.5318,
+            "k": 1.0924
+          }
+        ],
+        "reason": "相似度 0.609 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "A_scale125",
+        "candidate": "B_scale110",
+        "score": 0.6094,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.7364,
+            "k": 1.1474
+          },
+          {
+            "q": 2,
+            "c": 0,
+            "sim": 0.5318,
+            "k": 1.2017
+          }
+        ],
+        "reason": "相似度 0.609 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "A_scale125",
+        "candidate": "CST-C-001_step_bearing",
+        "score": 0.607,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 1,
+            "sim": 0.461,
+            "k": 2.2982
+          },
+          {
+            "q": 2,
+            "c": 0,
+            "sim": 0.6583,
+            "k": 2.0733
+          }
+        ],
+        "reason": "相似度 0.607 过低，判为不同件；2 对视图匹配（查询 3 / 候选 2）"
+      },
+      {
+        "query": "A_scale125",
+        "candidate": "drawing_baseline",
+        "score": 0.5734,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 1,
+            "c": 2,
+            "sim": 0.6507,
+            "k": 0.9058
+          },
+          {
+            "q": 2,
+            "c": 1,
+            "sim": 0.487,
+            "k": 0.5085
+          }
+        ],
+        "reason": "相似度 0.573 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "A_scale125",
+        "candidate": "dim_sample",
+        "score": 0.5589,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 1,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.5736,
+            "k": 0.8666
+          }
+        ],
+        "reason": "相似度 0.559 过低，判为不同件；1 对视图匹配（查询 3 / 候选 1）"
+      }
+    ],
+    "B_orig": [
+      {
+        "query": "B_orig",
+        "candidate": "B_scale110",
+        "score": 1.0,
+        "class": "B",
+        "scale_k": 1.1,
+        "scale_consistency": 0.0,
+        "matched_views": 3,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 1.0,
+            "k": 1.1
+          },
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.9995,
+            "k": 1.1
+          },
+          {
+            "q": 2,
+            "c": 2,
+            "sim": 1.0,
+            "k": 1.1
+          }
+        ],
+        "reason": "相似度 1.000，形状一致、候选图为查询图的 1.100 倍（比例一致性偏差 0.0%），建议按 0.909 缩放候选图改图复用；需复核板厚/孔径/折弯半径等标准要素"
+      },
+      {
+        "query": "B_orig",
+        "candidate": "drawing_baseline",
+        "score": 0.6949,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.6231,
+            "k": 1.3788
+          },
+          {
+            "q": 2,
+            "c": 2,
+            "sim": 0.7419,
+            "k": 0.3111
+          }
+        ],
+        "reason": "相似度 0.695 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "B_orig",
+        "candidate": "drawing_edited",
+        "score": 0.6949,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.6231,
+            "k": 1.3788
+          },
+          {
+            "q": 2,
+            "c": 2,
+            "sim": 0.7419,
+            "k": 0.3111
+          }
+        ],
+        "reason": "相似度 0.695 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "B_orig",
+        "candidate": "mounting-plate-8",
+        "score": 0.6237,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.4933,
+            "k": 0.5462
+          },
+          {
+            "q": 2,
+            "c": 1,
+            "sim": 0.7419,
+            "k": 0.3111
+          }
+        ],
+        "reason": "相似度 0.624 过低，判为不同件；2 对视图匹配（查询 3 / 候选 2）"
+      },
+      {
+        "query": "B_orig",
+        "candidate": "A_scale125",
+        "score": 0.6073,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 2,
+            "sim": 0.5279,
+            "k": 0.9154
+          },
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.7365,
+            "k": 0.9587
+          }
+        ],
+        "reason": "相似度 0.607 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "B_orig",
+        "candidate": "A_notch",
+        "score": 0.6073,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 2,
+            "sim": 0.5279,
+            "k": 0.7323
+          },
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.7365,
+            "k": 0.767
+          }
+        ],
+        "reason": "相似度 0.607 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "B_orig",
+        "candidate": "A_orig",
+        "score": 0.6073,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 2,
+            "sim": 0.5279,
+            "k": 0.7323
+          },
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.7365,
+            "k": 0.767
+          }
+        ],
+        "reason": "相似度 0.607 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "B_orig",
+        "candidate": "CST-C-001_step_bearing",
+        "score": 0.5392,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 1,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.5708,
+            "k": 1.8978
+          }
+        ],
+        "reason": "相似度 0.539 过低，判为不同件；1 对视图匹配（查询 3 / 候选 2）"
+      },
+      {
+        "query": "B_orig",
+        "candidate": "CST-A-001_mounting_plate",
+        "score": 0.5273,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 1,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.506,
+            "k": 0.8581
+          }
+        ],
+        "reason": "相似度 0.527 过低，判为不同件；1 对视图匹配（查询 3 / 候选 1）"
+      },
+      {
+        "query": "B_orig",
+        "candidate": "A_annot",
+        "score": 0.5023,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 1,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 1,
+            "sim": 0.5279,
+            "k": 0.7323
+          }
+        ],
+        "reason": "相似度 0.502 过低，判为不同件；1 对视图匹配（查询 3 / 候选 2）"
+      }
+    ],
+    "B_scale110": [
+      {
+        "query": "B_scale110",
+        "candidate": "B_orig",
+        "score": 1.0,
+        "class": "B",
+        "scale_k": 0.9091,
+        "scale_consistency": 0.0,
+        "matched_views": 3,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 1.0,
+            "k": 0.9091
+          },
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.9995,
+            "k": 0.9091
+          },
+          {
+            "q": 2,
+            "c": 2,
+            "sim": 1.0,
+            "k": 0.9091
+          }
+        ],
+        "reason": "相似度 1.000，形状一致、候选图为查询图的 0.909 倍（比例一致性偏差 0.0%），建议按 1.100 缩放候选图改图复用；需复核板厚/孔径/折弯半径等标准要素"
+      },
+      {
+        "query": "B_scale110",
+        "candidate": "drawing_baseline",
+        "score": 0.6949,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.6232,
+            "k": 1.2535
+          },
+          {
+            "q": 2,
+            "c": 2,
+            "sim": 0.7419,
+            "k": 0.2828
+          }
+        ],
+        "reason": "相似度 0.695 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "B_scale110",
+        "candidate": "drawing_edited",
+        "score": 0.6949,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.6232,
+            "k": 1.2535
+          },
+          {
+            "q": 2,
+            "c": 2,
+            "sim": 0.7419,
+            "k": 0.2828
+          }
+        ],
+        "reason": "相似度 0.695 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "B_scale110",
+        "candidate": "mounting-plate-8",
+        "score": 0.6237,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.4933,
+            "k": 0.4965
+          },
+          {
+            "q": 2,
+            "c": 1,
+            "sim": 0.7419,
+            "k": 0.2828
+          }
+        ],
+        "reason": "相似度 0.624 过低，判为不同件；2 对视图匹配（查询 3 / 候选 2）"
+      },
+      {
+        "query": "B_scale110",
+        "candidate": "A_notch",
+        "score": 0.6073,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 2,
+            "sim": 0.5279,
+            "k": 0.6657
+          },
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.7364,
+            "k": 0.6972
+          }
+        ],
+        "reason": "相似度 0.607 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "B_scale110",
+        "candidate": "A_orig",
+        "score": 0.6073,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 2,
+            "sim": 0.5279,
+            "k": 0.6657
+          },
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.7364,
+            "k": 0.6972
+          }
+        ],
+        "reason": "相似度 0.607 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "B_scale110",
+        "candidate": "A_scale125",
+        "score": 0.6073,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 2,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 2,
+            "sim": 0.5279,
+            "k": 0.8322
+          },
+          {
+            "q": 1,
+            "c": 1,
+            "sim": 0.7364,
+            "k": 0.8716
+          }
+        ],
+        "reason": "相似度 0.607 过低，判为不同件；2 对视图匹配（查询 3 / 候选 3）"
+      },
+      {
+        "query": "B_scale110",
+        "candidate": "CST-C-001_step_bearing",
+        "score": 0.5391,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 1,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.5708,
+            "k": 1.7253
+          }
+        ],
+        "reason": "相似度 0.539 过低，判为不同件；1 对视图匹配（查询 3 / 候选 2）"
+      },
+      {
+        "query": "B_scale110",
+        "candidate": "CST-A-001_mounting_plate",
+        "score": 0.5274,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 1,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 0,
+            "sim": 0.506,
+            "k": 0.7801
+          }
+        ],
+        "reason": "相似度 0.527 过低，判为不同件；1 对视图匹配（查询 3 / 候选 1）"
+      },
+      {
+        "query": "B_scale110",
+        "candidate": "A_annot",
+        "score": 0.5023,
+        "class": "D",
+        "scale_k": null,
+        "scale_consistency": null,
+        "matched_views": 1,
+        "view_pairs": [
+          {
+            "q": 0,
+            "c": 1,
+            "sim": 0.5279,
+            "k": 0.6657
+          }
+        ],
+        "reason": "相似度 0.502 过低，判为不同件；1 对视图匹配（查询 3 / 候选 2）"
+      }
+    ]
+  },
+  "evaluation": [
+    {
+      "query": "A_orig",
+      "candidate": "A_annot",
+      "expected": "A",
+      "expected_k": 1.0,
+      "predicted": "A",
+      "predicted_k": 1.0,
+      "score": 0.96,
+      "ok": true
+    },
+    {
+      "query": "A_orig",
+      "candidate": "A_notch",
+      "expected": "A",
+      "expected_k": 1.0,
+      "predicted": "A",
+      "predicted_k": 1.0,
+      "score": 0.9994,
+      "ok": true
+    },
+    {
+      "query": "A_orig",
+      "candidate": "A_scale125",
+      "expected": "B",
+      "expected_k": 1.25,
+      "predicted": "B",
+      "predicted_k": 1.25,
+      "score": 1.0,
+      "ok": true
+    },
+    {
+      "query": "A_orig",
+      "candidate": "A_scale080",
+      "expected": "B",
+      "expected_k": 0.8,
+      "predicted": "B",
+      "predicted_k": 0.8,
+      "score": 0.96,
+      "ok": true
+    },
+    {
+      "query": "A_scale125",
+      "candidate": "A_annot",
+      "expected": "B",
+      "expected_k": 0.8,
+      "predicted": "B",
+      "predicted_k": 0.8,
+      "score": 0.96,
+      "ok": true
+    },
+    {
+      "query": "A_scale080",
+      "candidate": "A_notch",
+      "expected": "B",
+      "expected_k": 1.25,
+      "predicted": "B",
+      "predicted_k": 1.25,
+      "score": 0.9593,
+      "ok": true
+    },
+    {
+      "query": "A_scale125",
+      "candidate": "A_notch",
+      "expected": "B",
+      "expected_k": 0.8,
+      "predicted": "B",
+      "predicted_k": 0.8,
+      "score": 0.9994,
+      "ok": true
+    },
+    {
+      "query": "B_orig",
+      "candidate": "B_scale110",
+      "expected": "B",
+      "expected_k": 1.1,
+      "predicted": "B",
+      "predicted_k": 1.1,
+      "score": 1.0,
+      "ok": true
+    },
+    {
+      "query": "B_scale110",
+      "candidate": "B_orig",
+      "expected": "B",
+      "expected_k": 0.9091,
+      "predicted": "B",
+      "predicted_k": 0.9091,
+      "score": 1.0,
+      "ok": true
+    },
+    {
+      "query": "A_orig",
+      "candidate": "B_orig",
+      "expected": "D",
+      "expected_k": null,
+      "predicted": "D",
+      "predicted_k": null,
+      "score": 0.6095,
+      "ok": true
+    },
+    {
+      "query": "A_orig",
+      "candidate": "B_scale110",
+      "expected": "D",
+      "expected_k": null,
+      "predicted": "D",
+      "predicted_k": null,
+      "score": 0.6094,
+      "ok": true
+    },
+    {
+      "query": "B_scale110",
+      "candidate": "A_notch",
+      "expected": "D",
+      "expected_k": null,
+      "predicted": "D",
+      "predicted_k": null,
+      "score": 0.6073,
+      "ok": true
+    }
+  ],
+  "summary": {
+    "pairs": 12,
+    "correct": 12,
+    "accuracy": 1.0,
+    "mean_scale_error": 0.0
+  }
+}

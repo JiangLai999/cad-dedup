@@ -1,0 +1,581 @@
+{
+  "files": {
+    "data/samples/haiha_iso/CST-A-001_mounting_plate.dxf": {
+      "name": "haiha_plate_dxf",
+      "url": "https://raw.githubusercontent.com/haiha-ux/cad-sample-tests/main/bai_a/CST-A-001_mounting_plate.dxf",
+      "bytes": 65019,
+      "sha256": "75e60777d0ca9643df010612b346bbdc8784bbd4e2a24ddee19506c9cf8b938e",
+      "license": "no license file (test only, do not redistribute)",
+      "group": "data"
+    },
+    "data/samples/haiha_iso/CST-C-001_step_bearing.dxf": {
+      "name": "haiha_bearing_dxf",
+      "url": "https://raw.githubusercontent.com/haiha-ux/cad-sample-tests/main/bai_c/CST-C-001_step_bearing.dxf",
+      "bytes": 81814,
+      "sha256": "7f1fc69cf33bf52989f7da2278703e9a631ec6f64f9c649f5639a734dbe14302",
+      "license": "no license file (test only, do not redistribute)",
+      "group": "data"
+    },
+    "data/samples/haiha_iso/README.upstream.md": {
+      "name": "haiha_readme",
+      "url": "https://raw.githubusercontent.com/haiha-ux/cad-sample-tests/main/README.md",
+      "bytes": 11178,
+      "sha256": "f96db6fa9fb4756bf8f404d9aa195908042c1ca8ae45227b07a934458c63d3a0",
+      "license": "no license file (test only)",
+      "group": "data"
+    },
+    "data/samples/agentcad/mounting-plate-8.dxf": {
+      "name": "agentcad_plate_dxf",
+      "url": "https://raw.githubusercontent.com/Jane-o-O-o-O/Agent-CAD/main/docs/refactor/assets/extension/mounting-plate-8.dxf",
+      "bytes": 75731,
+      "sha256": "d54fc72714912b267c413671c0bfb064491cadecad4d4e12cd1bf47a0f89ed28",
+      "license": "MIT (Agent-CAD repo)",
+      "group": "data"
+    },
+    "data/samples/agentcad/drawing_baseline.dxf": {
+      "name": "agentcad_drawing_base_dxf",
+      "url": "https://raw.githubusercontent.com/Jane-o-O-o-O/Agent-CAD/main/docs/refactor/assets/extension/live-edit/baseline/drawing.dxf",
+      "bytes": 70068,
+      "sha256": "fe55f80eeef9ea8d794bed99c621588630b65a93146f705df3f84f7fe3a5ba9a",
+      "license": "MIT (Agent-CAD repo)",
+      "group": "data"
+    },
+    "data/samples/agentcad/drawing_edited.dxf": {
+      "name": "agentcad_drawing_edit_dxf",
+      "url": "https://raw.githubusercontent.com/Jane-o-O-o-O/Agent-CAD/main/docs/refactor/assets/extension/live-edit/edited/drawing.dxf",
+      "bytes": 71313,
+      "sha256": "cf9c04ba5956c0c3a3c5923b3fe4a05c2d2891edfd7b8138ce682c84f36ef6c2",
+      "license": "MIT (Agent-CAD repo)",
+      "group": "data"
+    },
+    "data/samples/librecad/dim_sample.dxf": {
+      "name": "librecad_dim_dxf",
+      "url": "https://raw.githubusercontent.com/librecad/LibreCAD/master/librecad/res/dxf/dim_sample.dxf",
+      "bytes": 47679,
+      "sha256": "4d8c69d226939bbe21848601b5db815e16b4de26c05ae6ed0d802eda9fed44c1",
+      "license": "GPL-2.0 (LibreCAD; local test only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_D01_1.jpg": {
+      "name": "hf_part10_d01_1",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_D01_1.jpg",
+      "bytes": 546193,
+      "sha256": "8ebe8bfc243b397c1e70d66f4e455cac9adcd4543fda1a9f82323bb89864f489",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_D01_2.jpg": {
+      "name": "hf_part10_d01_2",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_D01_2.jpg",
+      "bytes": 545711,
+      "sha256": "77db0419a03e2e30ab9b01c29d1be25bbb1ae2b438b8589fe8afbf376e0d4366",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_D01_3.jpg": {
+      "name": "hf_part10_d01_3",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_D01_3.jpg",
+      "bytes": 545672,
+      "sha256": "3cb68539030eed8ae00435091d5996f97961dfcc24671ced001cfff31979f25d",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_M01_1.jpg": {
+      "name": "hf_part10_m01_1",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_M01_1.jpg",
+      "bytes": 552001,
+      "sha256": "e8099ee860ce6821939dc4d1a0e89798c3ad9a185124d3badfadb3d93ecb0cac",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_M01_2.jpg": {
+      "name": "hf_part10_m01_2",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_M01_2.jpg",
+      "bytes": 549820,
+      "sha256": "f2d830e3167ea0b098d045809d18fdb993e04f35d53b27120b09b3f600278b92",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_M01_3.jpg": {
+      "name": "hf_part10_m01_3",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_M01_3.jpg",
+      "bytes": 549170,
+      "sha256": "d37a5e0deb7f378da9def3255b84d1bc14da1fa37f18018f5a0194fd28dec66a",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_S01_1.jpg": {
+      "name": "hf_part10_s01_1",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_S01_1.jpg",
+      "bytes": 553774,
+      "sha256": "de936d60ed32d74ea32b93a37e05cba47d66e714135ffc607ed72046383d8869",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_S01_2.jpg": {
+      "name": "hf_part10_s01_2",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_S01_2.jpg",
+      "bytes": 549488,
+      "sha256": "40425826520ecb78d2a25a74b1d6665f2e4a8b962fcfa294aa0efef5e47c6c35",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_S01_3.jpg": {
+      "name": "hf_part10_s01_3",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_S01_3.jpg",
+      "bytes": 550937,
+      "sha256": "ae1da0e99b95137a1a586c484d93078bcddf12c90ea284e5e5e888c5ffa952eb",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_T01_1.jpg": {
+      "name": "hf_part10_t01_1",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_T01_1.jpg",
+      "bytes": 553349,
+      "sha256": "ffee6cbc503f4884bc583ce64642f8b3b1dfe51e080658075897740928537ad6",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_T01_2.jpg": {
+      "name": "hf_part10_t01_2",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_T01_2.jpg",
+      "bytes": 556075,
+      "sha256": "48bb4afb0bc7a53e13b708f9b316b51b4e39eefd9542b573e82b0fb55e80e247",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_T01_3.jpg": {
+      "name": "hf_part10_t01_3",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_T01_3.jpg",
+      "bytes": 555695,
+      "sha256": "956cd9a97db1becd1329d1c5f2ead47a970a90b029e5b0cba37c8e2247dc9a36",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_DB01_1.jpg": {
+      "name": "hf_part10_db01_1",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_DB01_1.jpg",
+      "bytes": 545903,
+      "sha256": "2e79f672e8e91a4b6499eaaff09059be5d7a6c5f8b07bb295178765f4ef820e8",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_DB01_2.jpg": {
+      "name": "hf_part10_db01_2",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_DB01_2.jpg",
+      "bytes": 547462,
+      "sha256": "c1a5d3f9ee15de739e308865e3d11541a6a09ca5a6a3c4426001c76391c9f070",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_PERFECT_1.jpg": {
+      "name": "hf_part10_perfect_1",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_PERFECT_1.jpg",
+      "bytes": 553785,
+      "sha256": "0d05345311408472c54d3c81c4b1106b7aec6d4ad58dd8ef85ef482a972a1b75",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "data/external/hf_engineering_drawings/Part10_PERFECT_2.jpg": {
+      "name": "hf_part10_perfect_2",
+      "url": "https://huggingface.co/datasets/jcrzd/engineering-drawings/resolve/main/Part10_PERFECT_2.jpg",
+      "bytes": 553930,
+      "sha256": "fd747c3874a8435eddc3eb3f6177793b1781e08920405fc470f8189f2ee5d9d7",
+      "license": "license not declared on dataset card (evaluation only)",
+      "group": "data"
+    },
+    "references/drawing-checker/README.md": {
+      "name": "dc_readme",
+      "url": "https://raw.githubusercontent.com/Hiram31/Drawing-Checker/main/README.md",
+      "bytes": 15097,
+      "sha256": "caecf787d811f32ece78951ff98200e6eebd80047c7bd4c8d6b7906ddc9cfa14",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/drawing-checker/CITATION.cff": {
+      "name": "dc_citation",
+      "url": "https://raw.githubusercontent.com/Hiram31/Drawing-Checker/main/CITATION.cff",
+      "bytes": 983,
+      "sha256": "2f3647fec72e6a161ebfda744fcdd718a2501c4418dd57164aafc9098f42fd0f",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/drawing-checker/requirements.txt": {
+      "name": "dc_requirements",
+      "url": "https://raw.githubusercontent.com/Hiram31/Drawing-Checker/main/requirements.txt",
+      "bytes": 119,
+      "sha256": "3609bd340aa42b20220711ba99fd79df1dfde20fbaffc58046a3b2f587a6b215",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/drawing-checker/pipeline/drawing_checker_yolo_GPT.py": {
+      "name": "dc_pipeline_yolo_llm",
+      "url": "https://raw.githubusercontent.com/Hiram31/Drawing-Checker/main/pipeline/drawing_checker_yolo_GPT.py",
+      "bytes": 31319,
+      "sha256": "b2ea810d8b9d14cc8690d656543acfc50584e5801c5fbceb4ea923e8377b844f",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/drawing-checker/pipeline/drawing_checker_full_img.py": {
+      "name": "dc_pipeline_full_img",
+      "url": "https://raw.githubusercontent.com/Hiram31/Drawing-Checker/main/pipeline/drawing_checker_full_img.py",
+      "bytes": 5537,
+      "sha256": "a6fb71d3565a8e0337e5b69d2a1a61ed7bba4159a5c8608bb9a17ec095fc0c43",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/drawing-checker/model/predict.py": {
+      "name": "dc_model_predict",
+      "url": "https://raw.githubusercontent.com/Hiram31/Drawing-Checker/main/model/predict.py",
+      "bytes": 1467,
+      "sha256": "51743bc91e75de085808b59b82e83c2b751d494abf4606a0715a6f0e2ee8d969",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/drawing-checker/model/dataset.yaml": {
+      "name": "dc_model_dataset",
+      "url": "https://raw.githubusercontent.com/Hiram31/Drawing-Checker/main/model/dataset.yaml",
+      "bytes": 164,
+      "sha256": "ec310c27cb6a68c477cedeaa2b6c27b96ed7783e091bb97eab79d1947d1ab595",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/drawing-checker/images/base_ref.png": {
+      "name": "dc_sample_ref_png",
+      "url": "https://raw.githubusercontent.com/Hiram31/Drawing-Checker/main/images/ref_images/base_ref.png",
+      "bytes": 354797,
+      "sha256": "849523996cee4685d20f09df915c8c980ac0fbaf9b2f2d50e046bd35a75adf27",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/drawing-checker/images/base_target.png": {
+      "name": "dc_sample_target_png",
+      "url": "https://raw.githubusercontent.com/Hiram31/Drawing-Checker/main/images/target_images/base_target.png",
+      "bytes": 267995,
+      "sha256": "af9fcd024242c9e4def26eb8df1dafa7dbeeeab89f49071d76a34a642426d14a",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/tanim409/backend/main.py": {
+      "name": "t409_main",
+      "url": "https://raw.githubusercontent.com/tanim409/ai-assisted-engineering-drawing-comparison-system/main/backend/main.py",
+      "bytes": 3167,
+      "sha256": "f7fac1640c1a3cc75bd45ccd83f73348554890c433923e7134a059f2006d58a1",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/tanim409/backend/services/comparison_engine.py": {
+      "name": "t409_comparison_engine",
+      "url": "https://raw.githubusercontent.com/tanim409/ai-assisted-engineering-drawing-comparison-system/main/backend/services/comparison_engine.py",
+      "bytes": 20396,
+      "sha256": "869dda7cab33d154555a7ec72627dc9a0cdd380fb021ceab723f0577b6f03975",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/tanim409/backend/services/page_matcher.py": {
+      "name": "t409_page_matcher",
+      "url": "https://raw.githubusercontent.com/tanim409/ai-assisted-engineering-drawing-comparison-system/main/backend/services/page_matcher.py",
+      "bytes": 11006,
+      "sha256": "3fef3a0345e0cde84ed82daa7b53831d2eecb4eb1d276fa2a9121fe661dfa88c",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/tanim409/backend/services/align.py": {
+      "name": "t409_align",
+      "url": "https://raw.githubusercontent.com/tanim409/ai-assisted-engineering-drawing-comparison-system/main/backend/services/align.py",
+      "bytes": 4902,
+      "sha256": "3274ad653512a676227302b16c66c67c15b3127220741099d6709db2e4c0421e",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/tanim409/backend/services/diff.py": {
+      "name": "t409_diff",
+      "url": "https://raw.githubusercontent.com/tanim409/ai-assisted-engineering-drawing-comparison-system/main/backend/services/diff.py",
+      "bytes": 5515,
+      "sha256": "2dd065c3399e8ccfbcb177645019de48db67cbcb064115134915c07b5ff109e9",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/tanim409/backend/services/classify.py": {
+      "name": "t409_classify",
+      "url": "https://raw.githubusercontent.com/tanim409/ai-assisted-engineering-drawing-comparison-system/main/backend/services/classify.py",
+      "bytes": 22615,
+      "sha256": "527d1aab661c49f4fd2f733cfa893bb60ab4bf7b463d73385c7182b6c97f0f4d",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/tanim409/backend/services/pdf_pages.py": {
+      "name": "t409_pdf_pages",
+      "url": "https://raw.githubusercontent.com/tanim409/ai-assisted-engineering-drawing-comparison-system/main/backend/services/pdf_pages.py",
+      "bytes": 14578,
+      "sha256": "dc757394faae4cae669783bc2867651a1a54ec76531bb617836c49654ce1df10",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/tanim409/backend/schemas/drawing_schema.py": {
+      "name": "t409_schema",
+      "url": "https://raw.githubusercontent.com/tanim409/ai-assisted-engineering-drawing-comparison-system/main/backend/schemas/drawing_schema.py",
+      "bytes": 9882,
+      "sha256": "356a472001f4caf40e072fd0a1d1efe3bac352010702e817dfb6b40abfdff323",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/tanim409/backend/router/drawings.py": {
+      "name": "t409_router",
+      "url": "https://raw.githubusercontent.com/tanim409/ai-assisted-engineering-drawing-comparison-system/main/backend/router/drawings.py",
+      "bytes": 10433,
+      "sha256": "37640558411a840ba11b619c400e23205787b103b669095b874ffaae3c7e0a17",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/tanim409/docker-compose.yml": {
+      "name": "t409_docker",
+      "url": "https://raw.githubusercontent.com/tanim409/ai-assisted-engineering-drawing-comparison-system/main/docker-compose.yml",
+      "bytes": 1588,
+      "sha256": "f47f0132c3898b4bd36be4cc324a1b859ed343c42e94a19fef520e3cbcc15986",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/blueprint2cad/README.md": {
+      "name": "b2c_readme",
+      "url": "https://raw.githubusercontent.com/alexvalgui/blueprint2cad/main/README.md",
+      "bytes": 12108,
+      "sha256": "0bb0706faaf657aacf71355b372e3e55872f3ca3f5041bc3f8149be2ff7b6dc9",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/blueprint2cad/vfms/src/rendering/hlr_worker.py": {
+      "name": "b2c_hlr",
+      "url": "https://raw.githubusercontent.com/alexvalgui/blueprint2cad/main/vfms/src/rendering/hlr_worker.py",
+      "bytes": 6447,
+      "sha256": "b0527a11eda5d86a73ae0fbdb136c3f08871cc717370bc09c9a2d582ee38bc1c",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/blueprint2cad/vfms/src/rendering/render_png.py": {
+      "name": "b2c_render_png",
+      "url": "https://raw.githubusercontent.com/alexvalgui/blueprint2cad/main/vfms/src/rendering/render_png.py",
+      "bytes": 5319,
+      "sha256": "79b3c2360b0166ab507dc0304b5d273c896b766230058be27984d1c032803efa",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/blueprint2cad/vfms/src/extractor/multiview_extract.py": {
+      "name": "b2c_multiview",
+      "url": "https://raw.githubusercontent.com/alexvalgui/blueprint2cad/main/vfms/src/extractor/multiview_extract.py",
+      "bytes": 13213,
+      "sha256": "51fe08726bf8c6aa43d88f9656389eef1b9d0696802bf9f71f524f2a7060cb3d",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/blueprint2cad/vfms/src/extractor/feature_extractor.py": {
+      "name": "b2c_features",
+      "url": "https://raw.githubusercontent.com/alexvalgui/blueprint2cad/main/vfms/src/extractor/feature_extractor.py",
+      "bytes": 28975,
+      "sha256": "a434ba60b2f1f3efc781225c9fe314923098f6ff5381f07b97448c2b8c702eed",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/blueprint2cad/vlms/src/benchmark/run.py": {
+      "name": "b2c_run",
+      "url": "https://raw.githubusercontent.com/alexvalgui/blueprint2cad/main/vlms/src/benchmark/run.py",
+      "bytes": 7944,
+      "sha256": "c665514f5853bd5faa7e7896add2403dddc5a09772899fdf76c8d184771a8c70",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/blueprint2cad/vlms/src/benchmark/tasks.py": {
+      "name": "b2c_tasks",
+      "url": "https://raw.githubusercontent.com/alexvalgui/blueprint2cad/main/vlms/src/benchmark/tasks.py",
+      "bytes": 4262,
+      "sha256": "00b70dd7eeb1f333b13db086c04732a47772f02e3e9e9ad9a9c0b08850101cf2",
+      "license": "no repo license (reference only)",
+      "group": "ref"
+    },
+    "references/cad-drawing-to-model/LICENSE": {
+      "name": "skill_d2m_license",
+      "url": "https://raw.githubusercontent.com/Anson2251/cad-drawing-to-model-skill/main/LICENSE",
+      "bytes": 1066,
+      "sha256": "b66f5e983c66a8f0d849f7f2f2d56232cd701fe7795b07340df8813757858e81",
+      "license": "MIT",
+      "group": "ref"
+    },
+    "references/cad-drawing-to-model/README.md": {
+      "name": "skill_d2m_readme",
+      "url": "https://raw.githubusercontent.com/Anson2251/cad-drawing-to-model-skill/main/README.md",
+      "bytes": 6714,
+      "sha256": "4061db30fe1a74868021915b5355757e4cf73f9d4b30f0e0a0e499233533188f",
+      "license": "MIT",
+      "group": "ref"
+    },
+    "references/cad-drawing-to-model/skills/cad-drawing-to-model/SKILL.md": {
+      "name": "skill_d2m_skill",
+      "url": "https://raw.githubusercontent.com/Anson2251/cad-drawing-to-model-skill/main/skills/cad-drawing-to-model/SKILL.md",
+      "bytes": 21711,
+      "sha256": "9e3d0b705ef127b8f922cb196ca7d387d4190de46f1f3b50548c6d20d0272d21",
+      "license": "MIT",
+      "group": "ref"
+    },
+    "references/cad-drawing-to-model/skills/cad-drawing-to-model/reading-drawings.md": {
+      "name": "skill_d2m_reading",
+      "url": "https://raw.githubusercontent.com/Anson2251/cad-drawing-to-model-skill/main/skills/cad-drawing-to-model/reading-drawings.md",
+      "bytes": 5842,
+      "sha256": "5f86f0d8e1993a05bc3f14fe6e59e01ee4e35fa5a4ec28299872e378e5eed0c7",
+      "license": "MIT",
+      "group": "ref"
+    },
+    "references/cad-drawing-to-model/skills/cad-drawing-to-model/tools/render_dxf.py": {
+      "name": "skill_d2m_render_dxf",
+      "url": "https://raw.githubusercontent.com/Anson2251/cad-drawing-to-model-skill/main/skills/cad-drawing-to-model/tools/render_dxf.py",
+      "bytes": 1553,
+      "sha256": "ef8a68f7021e1a4dca199fb6039cdeac2e1cd21ce7370753d7eff4748d900f18",
+      "license": "MIT",
+      "group": "ref"
+    },
+    "references/cad-drawing-to-model/skills/cad-drawing-to-model/tools/export_drawing.py": {
+      "name": "skill_d2m_export",
+      "url": "https://raw.githubusercontent.com/Anson2251/cad-drawing-to-model-skill/main/skills/cad-drawing-to-model/tools/export_drawing.py",
+      "bytes": 9175,
+      "sha256": "f1f6d64625dc4608391c8d1447a064e42a3908c8962bbcd5aa6b8d7434f86f00",
+      "license": "MIT",
+      "group": "ref"
+    },
+    "references/mechanical-cad-skills/LICENSE": {
+      "name": "skill_mcs_license",
+      "url": "https://raw.githubusercontent.com/capwitf/mechanical-cad-skills/main/LICENSE",
+      "bytes": 1064,
+      "sha256": "3905e653629fe72f49fc437ae85c26966cfd7a6063e1ba41e129d4a53eea674e",
+      "license": "MIT",
+      "group": "ref"
+    },
+    "references/mechanical-cad-skills/README.md": {
+      "name": "skill_mcs_readme",
+      "url": "https://raw.githubusercontent.com/capwitf/mechanical-cad-skills/main/README.md",
+      "bytes": 8129,
+      "sha256": "d84b101ecb6f575ae269a81a4b03efd012f7824831a680b5bcd1a1f1d18208da",
+      "license": "MIT",
+      "group": "ref"
+    },
+    "references/mechanical-cad-skills/cad-region-compare/SKILL.md": {
+      "name": "skill_mcs_region_compare",
+      "url": "https://raw.githubusercontent.com/capwitf/mechanical-cad-skills/main/cad-region-compare/SKILL.md",
+      "bytes": 2985,
+      "sha256": "ec6a94b8dace91fb96d1cb12a1b20cd582abf58b1cb282b74cc120283b9956c3",
+      "license": "MIT",
+      "group": "ref"
+    },
+    "references/mechanical-cad-skills/cad-region-compare/scripts/compare_regions.py": {
+      "name": "skill_mcs_compare_script",
+      "url": "https://raw.githubusercontent.com/capwitf/mechanical-cad-skills/main/cad-region-compare/scripts/compare_regions.py",
+      "bytes": 7379,
+      "sha256": "94c497cc8be0050a78356131c373cb5a224ec3f5846f4d094e84b8129e40e88b",
+      "license": "MIT",
+      "group": "ref"
+    },
+    "references/mechanical-cad-skills/cad-reference-match/SKILL.md": {
+      "name": "skill_mcs_reference_match",
+      "url": "https://raw.githubusercontent.com/capwitf/mechanical-cad-skills/main/cad-reference-match/SKILL.md",
+      "bytes": 3697,
+      "sha256": "24e10ac52992a026bf355764a6651c72d8798fdb1636112928d71836b492d191",
+      "license": "MIT",
+      "group": "ref"
+    },
+    "references/cad-drawing-audit/LICENSE": {
+      "name": "audit_license",
+      "url": "https://raw.githubusercontent.com/oliver104207-cmyk/cad-drawing-audit/main/LICENSE",
+      "bytes": 1074,
+      "sha256": "b76c74b4ac74e3ed79a475f9995b390e0ce8ecc913da702fcb3de9c325e8868a",
+      "license": "MIT",
+      "group": "ref"
+    },
+    "references/cad-drawing-audit/README.md": {
+      "name": "audit_readme",
+      "url": "https://raw.githubusercontent.com/oliver104207-cmyk/cad-drawing-audit/main/README.md",
+      "bytes": 6794,
+      "sha256": "80e3711177d84801813385c2c3deed4e31b8ad567c99190c02997d3c3ee27cae",
+      "license": "MIT",
+      "group": "ref"
+    },
+    "references/cad-drawing-audit/audit.py": {
+      "name": "audit_script",
+      "url": "https://raw.githubusercontent.com/oliver104207-cmyk/cad-drawing-audit/main/audit.py",
+      "bytes": 5456,
+      "sha256": "f0537da157fd6973f74b0241ea7f1a440d289976c51ba18053b036898dbb45c2",
+      "license": "MIT",
+      "group": "ref"
+    },
+    "references/cad-drawing-audit/docs/known-failures.md": {
+      "name": "audit_known_failures",
+      "url": "https://raw.githubusercontent.com/oliver104207-cmyk/cad-drawing-audit/main/docs/known-failures.md",
+      "bytes": 3658,
+      "sha256": "86d1978c5c6022340ef787a161797f657dd28f279277c46ddd22895c58153081",
+      "license": "MIT",
+      "group": "ref"
+    }
+  },
+  "repos": {
+    "haiha-ux/cad-sample-tests": {
+      "license": null,
+      "default_branch": "main",
+      "head_sha": "150f4dce05a4",
+      "archived": false,
+      "size_kb": 1601
+    },
+    "Jane-o-O-o-O/Agent-CAD": {
+      "license": "MIT",
+      "default_branch": "main",
+      "head_sha": "bfb37827f505",
+      "archived": false,
+      "size_kb": 5989
+    },
+    "librecad/LibreCAD": {
+      "license": "NOASSERTION",
+      "default_branch": "master",
+      "head_sha": "47c51369c0aa",
+      "archived": false,
+      "size_kb": 349714
+    },
+    "Hiram31/Drawing-Checker": {
+      "license": null,
+      "default_branch": "main",
+      "head_sha": "4d57bf90564e",
+      "archived": false,
+      "size_kb": 20189
+    },
+    "tanim409/ai-assisted-engineering-drawing-comparison-system": {
+      "license": null,
+      "default_branch": "main",
+      "head_sha": "213ef872f690",
+      "archived": false,
+      "size_kb": 10958
+    },
+    "alexvalgui/blueprint2cad": {
+      "license": null,
+      "default_branch": "main",
+      "head_sha": "3061b37bf7db",
+      "archived": false,
+      "size_kb": 37905
+    },
+    "Anson2251/cad-drawing-to-model-skill": {
+      "license": "MIT",
+      "default_branch": "main",
+      "head_sha": "7470b5c9f2b7",
+      "archived": false,
+      "size_kb": 42
+    },
+    "capwitf/mechanical-cad-skills": {
+      "license": "MIT",
+      "default_branch": "main",
+      "head_sha": "aa431596857b",
+      "archived": false,
+      "size_kb": 70
+    },
+    "oliver104207-cmyk/cad-drawing-audit": {
+      "license": "MIT",
+      "default_branch": "main",
+      "head_sha": "2e9957f9eaf0",
+      "archived": false,
+      "size_kb": 31
+    }
+  }
+}

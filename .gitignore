@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment / scratch (machine-specific sandbox workaround)
+.tmp/
+_pyfix/
+
+# Third-party downloads: NOT redistributed. Re-fetch with scripts/fetch_oss.py.
+# Licenses: see docs/data-sources.md and references/MANIFEST.json.
+data/samples/
+data/external/
+references/*
+!references/README.md
+!references/MANIFEST.json
+
+# Generated demo artefacts are small and kept for reference:
+# outputs/ (demo_results.json, demo_summary.md)
+# data/synthetic/ (regenerable via scripts/make_synthetic_drawings.py)
