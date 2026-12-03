@@ -10,20 +10,24 @@ from .geometry.normalize import normalize_view
 from .geometry.views import build_views
 from .ingest.dxf_loader import load_dxf
 from .match.engine import match_drawings, search
-from .types import DrawingFeatures, MatchResult
+from .types import DrawingFeatures, MatchResult, NormalizedView
 
 __all__ = [
-    "process_dxf", "process_dir", "build_index", "search", "match_drawings",
+    "process_dxf", "process_dxf_full", "process_dir", "build_index", "search",
+    "match_drawings",
 ]
 
 DEFAULT_SKIP_DIRS = {"references", "data/external", ".venv", "__pycache__", ".git"}
 
 
-def process_dxf(path: str | Path) -> DrawingFeatures:
-    """Read one DXF and compute per-view fingerprints (annotation stripped)."""
+def process_dxf_full(
+    path: str | Path,
+) -> tuple[DrawingFeatures, list[NormalizedView]]:
+    """Read one DXF; return features plus the normalized views (for previews/reports)."""
     data = load_dxf(path)
     views = build_views(data["segments"], data["circles"], data["bend_segments"])
     fps = []
+    norms: list[NormalizedView] = []
     for view in views:
         norm = normalize_view(view)
         if norm is None:
@@ -31,12 +35,13 @@ def process_dxf(path: str | Path) -> DrawingFeatures:
         fp = fingerprint_view(norm)
         if fp.mask_ok:
             fps.append(fp)
+            norms.append(norm)
     stats = dict(data["stats"])
     stats["n_views"] = len(views)
     stats["n_views_fingerprinted"] = len(fps)
     stats["parse_ok"] = True
     stats["path"] = str(path)
-    return DrawingFeatures(
+    features = DrawingFeatures(
         path=str(path),
         name=Path(path).stem,
         units=data["units"],
@@ -44,6 +49,12 @@ def process_dxf(path: str | Path) -> DrawingFeatures:
         views=fps,
         stats=stats,
     )
+    return features, norms
+
+
+def process_dxf(path: str | Path) -> DrawingFeatures:
+    """Read one DXF and compute per-view fingerprints (annotation stripped)."""
+    return process_dxf_full(path)[0]
 
 
 def _iter_dxf(root: Path, recursive: bool = True) -> list[Path]:

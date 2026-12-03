@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT / "backend"))
 
 from cad_dedup.match.engine import search  # noqa: E402
 from cad_dedup.pipeline import build_index, process_dxf  # noqa: E402

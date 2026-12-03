@@ -1,0 +1,95 @@
+# =============================================================================
+# GitHub Actions CI —— 后端单测 / 前端构建 / Docker Compose 配置校验
+# -----------------------------------------------------------------------------
+# 触发：push 到 main/master 或任意 Pull Request；也可在 Actions 页面手动触发。
+# 说明：backend 测试依赖 backend/ 下的 FastAPI 应用与 tests 目录（由后端开发提供）；
+#       若后端尚未合入，backend job 会因缺少 backend/pyproject.toml 或 tests 失败，
+#       这是预期的（合并后自动恢复），请勿删除此文件以绕过检查。
+# =============================================================================
+name: CI
+
+"on":
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # ---------------------------------------------------------------------------
+  # 后端：安装可编辑包 + dev 依赖，运行 pytest
+  # ---------------------------------------------------------------------------
+  backend:
+    name: Backend · pytest (Python 3.13)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: |
+            backend/pyproject.toml
+            backend/requirements.txt
+
+      - name: Install backend (editable + dev extras)
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e "backend[dev]"
+
+      - name: Run pytest
+        run: python -m pytest backend/tests -q
+
+  # ---------------------------------------------------------------------------
+  # 前端：Node 22 安装依赖并构建生产包
+  # ---------------------------------------------------------------------------
+  frontend:
+    name: Frontend · npm build (Node 22)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install dependencies
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci --no-audit --no-fund
+          else
+            npm install --no-audit --no-fund
+          fi
+
+      - name: Build production bundle
+        run: npm run build
+
+  # ---------------------------------------------------------------------------
+  # 部署编排校验：.env.example → .env 后校验 docker-compose.yml 可解析
+  # ---------------------------------------------------------------------------
+  compose-config:
+    name: Compose · config 校验
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate docker-compose.yml
+        run: |
+          cp .env.example .env
+          docker compose --env-file .env config > /dev/null
+          echo "docker-compose.yml 配置校验通过"

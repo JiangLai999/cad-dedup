@@ -1,6 +1,8 @@
-# 架构与算法说明（PoC v0.1）
+# 架构与算法说明（算法库 v0.1 / 平台 v2.0）
 
-> 对应代码：`src/cad_dedup/`。本文说明当前实现、参数、评分公式与限制；
+> 企业级平台架构（FastAPI + PostgreSQL + React + Docker）见
+> [enterprise-design.md](enterprise-design.md)。本文说明算法实现、参数、评分公式与限制；
+> 对应代码：`backend/cad_dedup/`（算法库）与 `backend/app/`（平台服务）。
 > 所有阈值都是初始值，需在真实标注集上校准（见文末“校准协议”）。
 
 ## 1. 目标与判定口径
@@ -90,7 +92,7 @@ match/engine.py
 | S ≥ 0.93 且 dev ≤ 5% | **B** | 等比相似件：按 1/k 缩放候选图改图复用；列出需复核的标准要素 |
 | S ≥ 0.93 但 dev > 5% | **C** | 各视图比例不一致，按相似件处理 |
 
-> 阈值集中在 `src/cad_dedup/config.py`：`CLASS_A_MIN_SCORE`、`CLASS_C_MIN_SCORE`、
+> 阈值集中在 `backend/cad_dedup/config.py`：`CLASS_A_MIN_SCORE`、`CLASS_C_MIN_SCORE`、
 > `SCALE_UNITY_TOL`、`CLASS_B_MAX_SCALE_DEV`。
 
 ## 6. 评测协议

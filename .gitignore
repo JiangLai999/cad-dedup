@@ -3,8 +3,22 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+*.db
+*.sqlite3
+backend/tests/_storage/
+data/storage/
 
-# Local environment / scratch (machine-specific sandbox workaround)
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Local environment / scratch
 .tmp/
 _pyfix/
 

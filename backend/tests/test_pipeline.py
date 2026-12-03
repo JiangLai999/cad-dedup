@@ -10,7 +10,7 @@ from cad_dedup.ingest.dxf_loader import classify_layer, load_dxf
 from cad_dedup.match.engine import match_drawings
 from cad_dedup.pipeline import process_dxf
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 SYN = ROOT / "data" / "synthetic"
 SAMPLES = ROOT / "data" / "samples"
 

@@ -1,0 +1,228 @@
+# =============================================================================
+# CAD 图纸查重 / 相似零件复用 —— 企业级私有化部署编排
+# -----------------------------------------------------------------------------
+# 服务拓扑（详见 docs/enterprise-design.md §7 与 docs/deployment.md）：
+#   db          PostgreSQL 16（业务数据，volume: pgdata）
+#   redis       Redis 7（Celery broker / 缓存）
+#   minio       MinIO（S3 兼容对象存储：图纸原件 / 缩略图 / 报告，volume: miniodata）
+#   minio-init  一次性任务：等待 MinIO 就绪并创建 S3 bucket（幂等）
+#   api         FastAPI（执行 alembic 迁移后启动 uvicorn，8000）
+#   worker      Celery worker（与 api 同一 backend 镜像）
+#   web         Nginx + 前端静态文件（8080 -> 80，反代 /api 到 api:8000）
+#
+# 快速开始（在 cad-dedup/ 目录执行）：
+#   Copy-Item .env.example .env      # PowerShell
+#   cp .env.example .env             # bash
+#   # 编辑 .env，替换所有 change-me 占位值（SECRET_KEY / 数据库 / MinIO / 管理员密码）
+#   docker compose --env-file .env up -d --build
+#
+# 说明：
+#   * 本文件所有 ${VAR} 默认值仅供 `docker compose config` 语法校验与兜底；
+#     真实部署必须提供 .env（见 Makefile 的 check-env 与 docs/deployment.md）。
+#   * 服务 env_file 使用 `required: false`（Compose v2.24+），因此没有 .env 时
+#     `docker compose config` 仍可校验；但 `up` 前请务必复制 .env。
+#   * 命名卷 pgdata / miniodata 是唯一有状态数据，升级/迁移前务必备份。
+# =============================================================================
+
+name: cad-dedup
+
+# 统一日志轮转，防止长时间运行把宿主机磁盘写满（可用 docker compose logs 查看）
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "20m"
+    max-file: "5"
+
+services:
+  # ---------------------------------------------------------------------------
+  # PostgreSQL：业务数据（users / drawings / match_results / audit_logs ...）
+  # ---------------------------------------------------------------------------
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    logging: *default-logging
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-cad}
+      POSTGRES_USER: ${POSTGRES_USER:-cad}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-cad}
+      TZ: ${TZ:-Asia/Shanghai}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  # ---------------------------------------------------------------------------
+  # Redis：Celery broker / 结果后端 / 缓存（无持久化卷，队列丢失可重跑任务）
+  # ---------------------------------------------------------------------------
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    logging: *default-logging
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+      start_period: 10s
+
+  # ---------------------------------------------------------------------------
+  # MinIO：S3 兼容对象存储
+  #   9000   S3 API（宿主机可访问，便于本机调试/迁移工具；也可只走容器网络）
+  #   9001   Web 控制台（仅绑定 127.0.0.1，生产建议经堡垒机/内网访问）
+  # ---------------------------------------------------------------------------
+  minio:
+    image: minio/minio:latest
+    restart: unless-stopped
+    logging: *default-logging
+    command: ["server", "/data", "--console-address", ":9001"]
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-minioadmin}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-minioadmin}
+      TZ: ${TZ:-Asia/Shanghai}
+    ports:
+      - "9000:9000"
+      - "127.0.0.1:9001:9001"
+    volumes:
+      - miniodata:/data
+    healthcheck:
+      # 新版 minio 镜像自带 mc；旧镜像可用 curl 健康端点作为兜底
+      test: ["CMD-SHELL", "mc ready local 2>/dev/null || curl -fsS http://127.0.0.1:9000/minio/health/live >/dev/null 2>&1 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  # ---------------------------------------------------------------------------
+  # minio-init：一次性初始化（等待 MinIO healthy 后创建 bucket，幂等可重复执行）
+  #   * 使用 MINIO_ROOT_* 建 alias，因此 S3_ACCESS_KEY/S3_SECRET_KEY 必须与之一致
+  #   * bucket 保持私有（图纸敏感）；如需匿名只读，见 docs/deployment.md 安全章节
+  # ---------------------------------------------------------------------------
+  minio-init:
+    image: minio/mc:latest
+    restart: "no"
+    logging: *default-logging
+    depends_on:
+      minio:
+        condition: service_healthy
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-minioadmin}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-minioadmin}
+      S3_BUCKET: ${S3_BUCKET:-cad-dedup}
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        set -e
+        echo "[minio-init] waiting for MinIO ..."
+        until mc alias set local "http://minio:9000" "$$MINIO_ROOT_USER" "$$MINIO_ROOT_PASSWORD" >/dev/null 2>&1; do
+          sleep 2
+        done
+        mc mb --ignore-existing "local/$$S3_BUCKET"
+        # 默认保持私有：不执行匿名策略，避免图纸被匿名下载。
+        # 仅演示环境如需匿名只读，可取消下一行注释：
+        # mc anonymous set download "local/$$S3_BUCKET"
+        echo "[minio-init] bucket '$$S3_BUCKET' is ready"
+
+  # ---------------------------------------------------------------------------
+  # api：FastAPI 应用。先执行 Alembic 迁移，再启动 uvicorn。
+  #   Dockerfile 由后端开发提供（backend/Dockerfile），工作目录假定为 /app。
+  #   仅将 8000 绑定到本机回环，正式访问统一走 web:8080 反代。
+  # ---------------------------------------------------------------------------
+  api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: cad-dedup-backend:latest
+    restart: unless-stopped
+    logging: *default-logging
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      TZ: ${TZ:-Asia/Shanghai}
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+    command:
+      - sh
+      - -c
+      - "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000 --proxy-headers"
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/healthz', timeout=3)"
+      interval: 30s
+      timeout: 10s
+      retries: 10
+      start_period: 60s
+
+  # ---------------------------------------------------------------------------
+  # worker：Celery 异步任务（导入解析、批量比对、报告生成）
+  # ---------------------------------------------------------------------------
+  worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: cad-dedup-backend:latest
+    restart: unless-stopped
+    logging: *default-logging
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      TZ: ${TZ:-Asia/Shanghai}
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+    command:
+      - celery
+      - -A
+      - app.workers.celery_app
+      - worker
+      - --loglevel=info
+
+  # ---------------------------------------------------------------------------
+  # web：前端静态站点 + Nginx（/api 反代到 api:8000）
+  #   Dockerfile 由前端开发提供（frontend/Dockerfile），监听容器 80 端口。
+  # ---------------------------------------------------------------------------
+  web:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    image: cad-dedup-frontend:latest
+    restart: unless-stopped
+    logging: *default-logging
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "8080:80"
+    healthcheck:
+      # frontend 镜像基于 nginx:alpine（BusyBox wget），与 Dockerfile 内 HEALTHCHECK 保持一致
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+volumes:
+  # PostgreSQL 数据目录（业务数据，最关键的备份对象）
+  pgdata:
+  # MinIO 数据目录（图纸原件 / 缩略图 / 报告）
+  miniodata:
